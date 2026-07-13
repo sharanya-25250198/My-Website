@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sharanya K - Personal Portfolio Website. MCA Student seeking internship and placement opportunities." />
+  <title>Sharanya K | Portfolio</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <!-- Custom Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Background Decorative Blurs -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+
+  <!-- Navigation Header -->
+  <header id="header">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <span>Sharanya</span><span class="dot">.</span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#education" class="nav-link" data-section="education">Education</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#achievements" class="nav-link" data-section="achievements">Achievements</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle light/dark theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="#contact" class="btn btn-sm btn-outline hide-mobile">Hire Me</a>
+        <button id="mobile-menu-toggle" aria-label="Toggle menu" class="mobile-toggle">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home / Hero Section -->
+    <section id="home" class="section hero-section">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="badge">Available for Work</div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="highlight">Sharanya K</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            I am a <span id="typing-text"></span><span class="cursor">|</span>
+          </h2>
+          <p class="hero-description">
+            MCA student at St. Aloysius Deemed to be University AIMIT, currently seeking internship and placement opportunities. Passionate about software development, mobile apps, and database management.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              View Projects <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              Let's Talk <i class="fa-solid fa-comment"></i>
+            </a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://github.com/sharanya-25250198" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://linkedin.com/in/sharanya-k-9a77a6307" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="avatar-wrapper">
+            <div class="avatar-ring"></div>
+            <!-- Profile Image -->
+            <img class="avatar-img" src="/profile.jpg" alt="Sharanya K Profile Picture" />
+          </div>
+          <div class="floating-badge badge-1">
+            <i class="fa-solid fa-graduation-cap text-cyan"></i>
+            <div>
+              <h3>MCA Candidate</h3>
+              <p>St. Aloysius AIMIT</p>
+            </div>
+          </div>
+          <div class="floating-badge badge-2">
+            <i class="fa-solid fa-laptop-code text-purple"></i>
+            <div>
+              <h3>3 Projects</h3>
+              <p>Built</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-down-indicator" aria-label="Scroll Down">
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="subtitle">Get to know me</span>
+          <h2 class="title">About Me</h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-info">
+            <h3>Who am I?</h3>
+            <p>
+              I am an MCA student at St. Aloysius Deemed to be University AIMIT, currently in my 3rd semester. I completed my Bachelor of Computer Applications (BCA) at SDM College of Business Management.
+            </p>
+            <p>
+              I am eager to apply my learning in Android development, .NET, and Web application systems. My goal is to secure a challenging internship or placement opportunity where I can contribute to projects and expand my software engineering capabilities.
+            </p>
+            <div class="stats-grid">
+              <div class="stat-card">
+                <span class="stat-number">3rd Sem</span>
+                <span class="stat-label">MCA Candidate</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number">3</span>
+                <span class="stat-label">Core Projects</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-skills">
+            <h3>My Tech Stack</h3>
+            <p class="skills-intro">Here are the technologies I work with regularly to bring applications to life:</p>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Frontend (HTML/CSS/JS)</span>
+                  <span class="skill-percent">95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 95%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">React & Vue</span>
+                  <span class="skill-percent">88%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 88%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Node.js / Express</span>
+                  <span class="skill-percent">82%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 82%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Database (MongoDB/SQL)</span>
+                  <span class="skill-percent">78%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 78%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Vite / Webpack / Tooling</span>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" style="width: 90%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="subtitle">My academic history</span>
+          <h2 class="title">Education & Background</h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2025 - Present</div>
+            <div class="timeline-content">
+              <h3>Master of Computer Applications (MCA)</h3>
+              <h4>St. Aloysius Deemed to be University AIMIT</h4>
+              <p>Currently in the 3rd Semester. Exploring advanced software development methodologies, mobile app development, database structures, and enterprise networking architectures.</p>
+              <div class="timeline-tags">
+                <span>Android</span>
+                <span>.NET Development</span>
+                <span>DBMS</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">Completed</div>
+            <div class="timeline-content">
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+              <h4>SDM College of Business Management</h4>
+              <p>Acquired strong foundational knowledge in computer applications, database systems, and object-oriented programming. Completed the final year project on service management workflows.</p>
+              <div class="timeline-tags">
+                <span>BCA Degree</span>
+                <span>Database Systems</span>
+                <span>Java & C++</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="subtitle">My recent work</span>
+          <h2 class="title">Featured Projects</h2>
+          <div class="header-line"></div>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="android">Android</button>
+          <button class="filter-btn" data-filter="dotnet">.NET</button>
+          <button class="filter-btn" data-filter="web">Web & Database</button>
+        </div>
+
+        <!-- Project Grid -->
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card" data-category="android">
+            <div class="project-img-wrapper">
+              <div class="project-img-placeholder design-bg">
+                <i class="fa-brands fa-android"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="https://github.com/sharanya-25250198" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Code">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="#" class="project-link" aria-label="View Live Demo">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-details">
+              <span class="project-category">Android Development</span>
+              <h3>Unimate Student Connect</h3>
+              <p>A mobile platform designed to bridge connection gaps between students, facilitating easy communication and notices.</p>
+              <div class="project-tags">
+                <span>Android Studio</span>
+                <span>Java/Kotlin</span>
+                <span>Firebase</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card" data-category="dotnet">
+            <div class="project-img-wrapper">
+              <div class="project-img-placeholder portal-bg">
+                <i class="fa-solid fa-droplet"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="https://github.com/sharanya-25250198" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Code">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="#" class="project-link" aria-label="View Live Demo">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-details">
+              <span class="project-category">Enterprise App</span>
+              <h3>Blood Bank System</h3>
+              <p>Completed in MCA 2nd semester. A database-centric platform built in .NET for managing donor details and inventory.</p>
+              <div class="project-tags">
+                <span>.NET C#</span>
+                <span>SQL Server</span>
+                <span>ADO.NET</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card" data-category="web">
+            <div class="project-img-wrapper">
+              <div class="project-img-placeholder dashboard-bg">
+                <i class="fa-solid fa-scissors"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="https://github.com/sharanya-25250198" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Code">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="#" class="project-link" aria-label="View Live Demo">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-details">
+              <span class="project-category">BCA Final Year Project</span>
+              <h3>Beauty Parlour Management System</h3>
+              <p>A web and database solution organizing bookings, staff logs, and invoicing operations for beauty salons.</p>
+              <div class="project-tags">
+                <span>HTML/CSS</span>
+                <span>JavaScript</span>
+                <span>MySQL / PHP</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="section achievements-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="subtitle">Highlights & Awards</span>
+          <h2 class="title">Key Achievements</h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="achievements-grid">
+          <div class="achievement-card">
+            <div class="achievement-icon">
+              <i class="fa-solid fa-mobile-screen-button"></i>
+            </div>
+            <h3>Unimate Student Connect</h3>
+            <p>Successfully designed and deployed a comprehensive Android application to address student networking challenges.</p>
+          </div>
+
+          <div class="achievement-card">
+            <div class="achievement-icon">
+              <i class="fa-solid fa-database"></i>
+            </div>
+            <h3>Enterprise .NET System</h3>
+            <p>Developed a secure .NET database dashboard managing blood donor logs and request systems during my 2nd semester.</p>
+          </div>
+
+          <div class="achievement-card">
+            <div class="achievement-icon">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <h3>BCA Final Year Capstone</h3>
+            <p>Built a Beauty Parlour Management System workflow from scratch, integrating relational tables and front-end tools.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="subtitle">Get in touch</span>
+          <h2 class="title">Contact Me</h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-panel">
+            <h3>Let's start a conversation</h3>
+            <p>Have an interesting project proposal or a position open? Drop a line or send me an email. I usually reply within 24 hours.</p>
+            
+            <div class="contact-details-list">
+              <div class="contact-detail-item">
+                <div class="detail-icon">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div>
+                  <h4>Email</h4>
+                  <a href="mailto:sharanyapoojary07@gmail.com">sharanyapoojary07@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <div class="detail-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                  <h4>Location</h4>
+                  <span>Mangaluru, Karnataka, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-socials-cta">
+              <h4>Follow My Work</h4>
+              <div class="social-links">
+                <a href="https://github.com/sharanya-25250198" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com/in/sharanya-k-9a77a6307" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-panel">
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="input-group">
+                  <input type="text" id="form-name" required placeholder=" " />
+                  <label for="form-name">Your Name</label>
+                  <span class="error-msg">Name is required</span>
+                </div>
+                <div class="input-group">
+                  <input type="email" id="form-email" required placeholder=" " />
+                  <label for="form-email">Email Address</label>
+                  <span class="error-msg">Please enter a valid email</span>
+                </div>
+              </div>
+              <div class="input-group">
+                <input type="text" id="form-subject" required placeholder=" " />
+                <label for="form-subject">Subject</label>
+                <span class="error-msg">Subject is required</span>
+              </div>
+              <div class="input-group">
+                <textarea id="form-message" required rows="5" placeholder=" "></textarea>
+                <label for="form-message">Message</label>
+                <span class="error-msg">Message cannot be empty</span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">
+                Send Message <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </form>
+            <div id="form-toast" class="toast">Message Sent Successfully!</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p class="copyright">&copy; 2026 Sharanya K. All rights reserved.</p>
+      <p class="design-credit">Designed & Coded with <i class="fa-solid fa-heart text-red"></i></p>
+    </div>
+  </footer>
+
+  <!-- Custom Mobile Fullscreen Navigation Overlay -->
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+    <button id="mobile-menu-close" aria-label="Close menu" class="mobile-close">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <nav class="mobile-nav-links">
+      <a href="#home" class="mobile-nav-link">Home</a>
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#education" class="mobile-nav-link">Education</a>
+      <a href="#projects" class="mobile-nav-link">Projects</a>
+      <a href="#achievements" class="mobile-nav-link">Achievements</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+    </nav>
+  </div>
+
+  <!-- Custom JS -->
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
